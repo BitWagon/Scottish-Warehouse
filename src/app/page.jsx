@@ -676,11 +676,11 @@ export default function Home() {
             <div className="grid gap-14 lg:grid-cols-[.9fr_1.1fr] lg:items-center">
               <div>
                 <span className="text-sm font-bold uppercase tracking-wider text-green-700">
-                  Why Nexa
+                  Why Scotish
                 </span>
 
                 <h2 className="mt-4 text-3xl font-bold text-slate-900 md:text-5xl">
-                  Business Comparison Made Simple
+                  Warehouse Comparison Made Simple
                 </h2>
 
                 <p className="mt-6 text-lg leading-8 text-slate-600">
@@ -736,7 +736,7 @@ export default function Home() {
             <div className="grid gap-12 lg:grid-cols-2 lg:items-center">
               <div>
                 <span className="text-sm font-bold uppercase tracking-wider text-green-700">
-                  The Nexa Approach
+                  The Scottish Approach
                 </span>
 
                 <h2 className="mt-4 text-3xl font-bold text-slate-900 md:text-5xl">
@@ -750,7 +750,7 @@ export default function Home() {
                 </p>
 
                 <p className="mt-5 text-lg leading-8 text-slate-600">
-                  Nexa brings the process into one place so businesses can
+                  The Scottish  Approach brings the process into one place so businesses can
                   start with a simple enquiry and explore suitable solutions
                   for their requirements.
                 </p>
@@ -892,7 +892,7 @@ export default function Home() {
                  <p className="text-lg leading-8 text-black">
                     Your time is valuable. Instead of managing multiple
                     enquiries across different business services, start with
-                    Nexa and explore your options through a simpler process.
+                    Scotish and explore your options through a simpler process.
                   </p>
 
                   <Link
@@ -1042,7 +1042,7 @@ export default function Home() {
             </h2>
 
             <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-slate-600">
-              Nexa is designed to make comparing business services easier.
+              Scotish is designed to make comparing business services easier.
               Whether you are reviewing an existing contract, opening a new
               premises or simply looking for suitable alternatives, you can
               start with one straightforward enquiry.

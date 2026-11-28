@@ -15,11 +15,11 @@ import {
 } from "lucide-react";
 
 export const metadata = {
-  title: "Commercial Waste Management | Nexa Business Solutions",
+  title: "Commercial Waste Management | Scotish Warehouse",
   description:
-    "Explore commercial waste collection, recycling and business waste management options with Nexa. Discover practical solutions for offices, retail, hospitality and commercial premises.",
+    "Explore commercial waste collection, recycling and business waste management options with Scotish Warehouse. Discover practical solutions for offices, retail, hospitality and commercial premises.",
   openGraph: {
-    title: "Commercial Waste Management | Nexa",
+    title: "Commercial Waste Management | Scotish Warehouse",
     description:
       "Explore business waste collection and recycling options designed around your commercial requirements.",
     type: "website",
@@ -224,7 +224,7 @@ export default function WastePage() {
                 </p>
 
                 <p className="mt-4 leading-8 text-neutral-600">
-                  Nexa helps businesses explore available waste management
+                  Scotish Warehouse helps businesses explore available waste management
                   options based on their activities, premises and collection
                   needs. Service availability, accepted waste types and
                   commercial terms depend on the relevant provider.

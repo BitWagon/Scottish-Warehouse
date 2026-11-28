@@ -25,8 +25,8 @@ const contactDetails = [
     icon: Mail,
     title: "Email Us",
     description: "Send us your questions anytime.",
-    value: "info@nexa.com",
-    href: "mailto:info@nexa.com",
+    value: "info@scotish.com",
+    href: "mailto:info@scotish.com",
   },
   {
     icon: MapPin,
@@ -203,7 +203,7 @@ export default function ContactPage() {
               </p>
 
               <form
-                action="mailto:info@nexa.com"
+                action="mailto:info@scotish.com"
                 method="post"
                 encType="text/plain"
                 className="mt-8 space-y-6"

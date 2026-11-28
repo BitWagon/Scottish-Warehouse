@@ -39,7 +39,7 @@ export default function CookiePolicyPage() {
 
               <p className="mt-5 max-w-2xl text-lg leading-8 text-slate-300">
                 This Cookie Policy explains how cookies and similar
-                technologies may be used when you visit the Nexa Business
+                technologies may be used when you visit the Scotish Warehouse
                 Solutions website.
               </p>
 
@@ -86,7 +86,7 @@ export default function CookiePolicyPage() {
 
               <p className="mt-5 leading-8 text-slate-600">
                 This policy provides general information about how cookies may
-                be used on the Nexa Business Solutions website and how you can
+                be used on the Scotish Warehouse website and how you can
                 manage them.
               </p>
 
@@ -119,7 +119,7 @@ export default function CookiePolicyPage() {
             <h2>2. How We May Use Cookies</h2>
 
             <p>
-              Nexa Business Solutions may use necessary cookies to support
+              Scotish Warehouse may use necessary cookies to support
               website functionality and, where appropriate, analytics or
               preference technologies.
             </p>
@@ -579,7 +579,7 @@ export default function CookiePolicyPage() {
 
             <p className="mx-auto mt-6 max-w-2xl leading-8 text-slate-300">
               If you have questions about how cookies or similar technologies
-              are used on our website, please contact Nexa Business Solutions
+              are used on our website, please contact Scotish Warehouse
               through the Contact Us page.
             </p>
 

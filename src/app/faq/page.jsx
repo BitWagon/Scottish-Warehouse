@@ -16,11 +16,11 @@ import {
 } from "lucide-react";
 
 export const metadata = {
-  title: "Help & FAQs | Nexa Business Solutions",
+  title: "Help & FAQs | Scotish Warehouse",
   description:
-    "Find answers to frequently asked questions about Nexa business services, energy, broadband, water, waste management, payment solutions, quotes and switching providers.",
+    "Find answers to frequently asked questions about Scotish Warehouse business services, energy, broadband, water, waste management, payment solutions, quotes and switching providers.",
   openGraph: {
-    title: "Help & FAQs | Nexa Business Solutions",
+    title: "Help & FAQs | Scotish Warehouse",
     description:
       "Get clear answers about business services, quote requests and the options available to your organisation.",
     type: "website",
@@ -49,7 +49,7 @@ const faqs = [
       "Timescales vary according to the service, provider, contract terms and your circumstances. Some services may require additional checks or arrangements. The expected timescale should be confirmed before you proceed.",
   },
   {
-    question: "What types of businesses can use Nexa?",
+    question: "What types of businesses can use Scotish?",
     answer:
       "Businesses have different needs, from independent shops and offices to hospitality, professional services and larger organisations. Contact us with your requirements so we can help you explore relevant service options.",
   },
@@ -69,7 +69,7 @@ const faqs = [
       "You can enquire about reviewing your current energy arrangements. Having a recent bill, your contract details and an estimate of your usage may help when exploring available electricity and gas options.",
   },
   {
-    question: "Can Nexa help with business broadband and phone services?",
+    question: "Can Scotish help with business broadband and phone services?",
     answer:
       "You can explore business connectivity options, including broadband and phone services. Availability and suitability depend on your location, technical requirements and the services offered by relevant providers.",
   },
@@ -84,7 +84,7 @@ const faqs = [
       "No. Availability, pricing, eligibility and contract terms can vary by provider, location, business type and individual circumstances. Any offer should be reviewed on its own terms before you make a decision.",
   },
   {
-    question: "How can I contact Nexa if I need more help?",
+    question: "How can I contact Scotish if I need more help?",
     answer:
       "Visit our Contact page to find the available ways to get in touch. You can also submit a quote enquiry and explain what you need help with so your enquiry can be directed appropriately.",
   },
@@ -181,7 +181,7 @@ export default function FAQPage() {
               </h1>
 
               <p className="mt-6 max-w-3xl text-lg leading-8 text-neutral-300">
-                Find helpful information about Nexa, our business services
+                Find helpful information about Scotish Warehouse, our business services
                 and the process of exploring available options. Whether you
                 are comparing energy, reviewing connectivity or enquiring
                 about other commercial services, this page is a useful place
@@ -388,7 +388,7 @@ export default function FAQPage() {
               </h2>
 
               <p className="mt-5 leading-8 text-neutral-600">
-                Explore the service areas available through Nexa. The
+                Explore the service areas available through Scotish Warehouse. The
                 options appropriate for your business will depend on your
                 requirements, location, eligibility and provider availability.
               </p>

@@ -26,7 +26,7 @@ export default function TermsPage() {
 
                 <p className="mt-6 max-w-2xl leading-8 text-slate-400">
                   These Terms & Conditions explain the general conditions
-                  applicable to your use of the Nexa Business Solutions
+                  applicable to your use of the Scotish Warehouse
                   website and the services and information made available
                   through it.
                 </p>
@@ -98,7 +98,7 @@ export default function TermsPage() {
 
             <p>
               These terms explain the general conditions applicable to use of
-              the Nexa Business Solutions website.
+              the Scotish Warehouse website.
             </p>
 
             <h2>2. Website Use</h2>
@@ -168,7 +168,7 @@ export default function TermsPage() {
             </p>
 
             <p>
-              Nexa Business Solutions does not replace or override the
+              Scotish Warehouse does not replace or override the
               contractual terms of a third-party provider.
             </p>
 
@@ -560,7 +560,7 @@ export default function TermsPage() {
 
               <p className="mt-4 text-sm leading-6 text-slate-500">
                 The final version should be adapted to reflect the actual
-                structure of Nexa Business Solutions, the services offered,
+                structure of Scotish Warehouse, the services offered,
                 relationships with third-party providers and applicable UK
                 legal requirements.
               </p>

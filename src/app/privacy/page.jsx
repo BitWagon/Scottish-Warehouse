@@ -25,7 +25,7 @@ export default function PrivacyPage() {
                 </p>
 
                 <p className="mt-6 max-w-2xl leading-8 text-slate-400">
-                  This Privacy Policy explains how Nexa Business Solutions
+                  This Privacy Policy explains how Scotish Warehouse
                   collects, uses, stores and protects information when you use
                   our website and services.
                 </p>
@@ -64,7 +64,7 @@ export default function PrivacyPage() {
                 </h2>
 
                 <p className="mt-5 leading-8 text-slate-600">
-                  Nexa Business Solutions respects your privacy and is
+                  Scotish Warehouse respects your privacy and is
                   committed to handling personal information responsibly.
                 </p>
 
@@ -96,7 +96,7 @@ export default function PrivacyPage() {
             </p>
 
             <p>
-              Nexa Business Solutions respects your privacy and is committed
+              Scotish Warehouse respects your privacy and is committed
               to handling personal information responsibly.
             </p>
 
@@ -188,7 +188,7 @@ export default function PrivacyPage() {
 
             <p>
               If you have questions about this Privacy Policy or how your
-              information is handled, please contact Nexa Business Solutions
+              information is handled, please contact Scotish Warehouse
               using the contact details provided on the website.
             </p>
 
@@ -502,7 +502,7 @@ export default function PrivacyPage() {
 
             <p className="mx-auto mt-5 max-w-2xl leading-8 text-slate-300">
               If you have questions about this Privacy Policy or how your
-              information is handled, please contact Nexa Business Solutions
+              information is handled, please contact Scotish Warehouse
               using the contact details provided on the website.
             </p>
 
