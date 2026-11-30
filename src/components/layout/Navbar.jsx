@@ -353,7 +353,7 @@ export default function Navbar() {
               </Link>
 
               <a
-                href="tel:+923336516071"
+                href="tel:+44 20 8087 4905"
                 onClick={closeMenus}
                 className={`${mobileLinkClass} gap-2`}
               >

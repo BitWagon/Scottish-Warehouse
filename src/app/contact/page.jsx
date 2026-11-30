@@ -183,7 +183,7 @@ export default function ContactPage() {
                     Prefer to speak with someone?
                   </p>
                   <a
-                    href="tel:+923336516071"
+                    href="tel:+44 20 8087 4905"
                     className="mt-2 inline-flex items-center gap-2 font-bold text-green-400 hover:text-green-300"
                   >
                     <Phone size={17} />
@@ -203,7 +203,7 @@ export default function ContactPage() {
               </p>
 
               <form
-                action="mailto:info@scotishwarehouse.com"
+                action="mailto:support@scotishwarehouse.co.uk"
                 method="post"
                 encType="text/plain"
                 className="mt-8 space-y-6"
