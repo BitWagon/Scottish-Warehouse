@@ -18,21 +18,21 @@ const contactDetails = [
     icon: Phone,
     title: "Call Us",
     description: "Speak directly with our team.",
-    value: "+92 333 6516071",
-    href: "tel:+923336516071",
+    value: "+44 20 8087 4905",
+    href: "tel:+442080874905",
   },
   {
     icon: Mail,
     title: "Email Us",
     description: "Send us your questions anytime.",
-    value: "info@scotish.com",
-    href: "mailto:info@scotish.com",
+    value: "support@scotishwarehouse.co.uk",
+    href: "mailto:support@scotishwarehouse.co.uk",
   },
   {
     icon: MapPin,
     title: "Our Location",
     description: "Serving businesses with reliable solutions.",
-    value: "Pakistan",
+    value: "United Kingdom",
     href: null,
   },
 ];
@@ -74,7 +74,7 @@ export default function ContactPage() {
               </a>
 
               <a
-                href="tel:+923336516071"
+                href="tel:+44 20 8087 4905"
                 className="inline-flex items-center gap-2 rounded-xl border border-white/25 px-6 py-3.5 font-semibold text-white transition hover:border-green-500 hover:text-green-400"
               >
                 <Phone size={18} />
@@ -187,7 +187,7 @@ export default function ContactPage() {
                     className="mt-2 inline-flex items-center gap-2 font-bold text-green-400 hover:text-green-300"
                   >
                     <Phone size={17} />
-                    +92 333 6516071
+                    +44 20 8087 4905
                   </a>
                 </div>
               </div>
@@ -203,7 +203,7 @@ export default function ContactPage() {
               </p>
 
               <form
-                action="mailto:info@scotish.com"
+                action="mailto:info@scotishwarehouse.com"
                 method="post"
                 encType="text/plain"
                 className="mt-8 space-y-6"
